@@ -1,0 +1,52 @@
+{
+  "name": "remindctl-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for remindctl - Apple Reminders CLI",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "remindctl-mcp": "build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node build/index.js",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "reminders",
+    "apple",
+    "macos",
+    "remindctl",
+    "claude",
+    "ai"
+  ],
+  "author": "Peter Siman",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/psiman-wandera/remindctl-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/psiman-wandera/remindctl-mcp/issues"
+  },
+  "homepage": "https://github.com/psiman-wandera/remindctl-mcp#readme",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
